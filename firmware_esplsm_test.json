@@ -1,7 +1,7 @@
 {
   "version": 11,
-  "url": "https://j45p41.github.io/ESPLSM_firmware_v10_0x4000.bin",
-  "size": 171980,
-  "checksum_md5": "b9031e6464811a95f86ae3aa897917c8",
-  "checksum_sha256": "58643c1da623ffadefd68eaeb2783fb6c0eb29bcd519015ee24931445db25b74"
+  "url": "https://j45p41.github.io/ESPLSM_bench_h37_signed_0x4000.bin",
+  "size": 172140,
+  "checksum_md5": "f68f4192cb0c9340e370d4bcf1b57ed3",
+  "checksum_sha256": "45f2e593b2bc67b1556f977918d85c53a54f6d14945ded283f635053f2ac995e"
 }
